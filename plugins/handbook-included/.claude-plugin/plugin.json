@@ -3,7 +3,19 @@
   "displayName": "Handbook Included",
   "version": "0.1.0",
   "description": "Search, write and catch up on your Handbook Included team handbook, keep notes in your own brain, and import whole sites, from your coding agent.",
-  "author": { "name": "Handbook Included", "url": "https://hbk.lyfincld.com" },
-  "homepage": "https://hbk.lyfincld.com",
-  "keywords": ["knowledge-base", "handbook", "docs", "mcp", "second-brain"]
+  "author": {
+    "name": "Handbook Included",
+    "url": "https://hbk.lyfincld.com"
+  },
+  "homepage": "https://www.lyfincld.com/handbook-included",
+  "keywords": [
+    "knowledge-base",
+    "handbook",
+    "docs",
+    "mcp",
+    "second-brain"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.lyfincld.com/handbook-included/privacy",
+  "termsOfServiceUrl": "https://www.lyfincld.com/handbook-included/terms"
 }

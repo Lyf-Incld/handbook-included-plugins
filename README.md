@@ -1,5 +1,7 @@
 # Handbook Included for coding agents
 
+[Handbook Included](https://www.lyfincld.com/handbook-included) · [Open the app](https://hbk.lyfincld.com)
+
 Use your Handbook Included handbook and second brain from Claude Code, Codex,
 VS Code (GitHub Copilot) and other agents. The plugin connects the
 Handbook Included MCP server (https://hbk.lyfincld.com/mcp) and adds skills:
@@ -76,3 +78,5 @@ with write access, edit what you can edit. For a read-only connection, set
 `scopes = ["read"]` in the Codex config, or connect with a client that asks
 only for `read`. Owners and Admins can switch agent access off for the whole
 workspace, and see and disconnect every connection.
+
+[Privacy policy](https://www.lyfincld.com/handbook-included/privacy) · [Terms of service](https://www.lyfincld.com/handbook-included/terms)
