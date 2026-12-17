@@ -8,6 +8,7 @@
     "url": "https://hbk.lyfincld.com"
   },
   "homepage": "https://www.lyfincld.com/handbook-included",
+  "license": "MIT",
   "keywords": [
     "knowledge-base",
     "handbook",
@@ -17,6 +18,5 @@
   ],
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.lyfincld.com/handbook-included/privacy",
-  "termsOfServiceUrl": "https://www.lyfincld.com/handbook-included/terms",
-  "license": "MIT"
+  "termsOfServiceUrl": "https://www.lyfincld.com/handbook-included/terms"
 }
