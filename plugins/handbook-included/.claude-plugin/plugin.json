@@ -17,5 +17,6 @@
   ],
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.lyfincld.com/handbook-included/privacy",
-  "termsOfServiceUrl": "https://www.lyfincld.com/handbook-included/terms"
+  "termsOfServiceUrl": "https://www.lyfincld.com/handbook-included/terms",
+  "license": "MIT"
 }

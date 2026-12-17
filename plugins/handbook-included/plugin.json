@@ -3,7 +3,17 @@
   "name": "handbook-included",
   "version": "0.1.0",
   "description": "Search, write and catch up on your Handbook Included team handbook, keep notes in your own brain, and import whole sites, from your coding agent.",
-  "author": { "name": "Handbook Included", "url": "https://hbk.lyfincld.com" },
+  "author": {
+    "name": "Handbook Included",
+    "url": "https://hbk.lyfincld.com"
+  },
   "homepage": "https://www.lyfincld.com/handbook-included",
-  "keywords": ["knowledge-base", "handbook", "docs", "mcp", "second-brain"]
+  "keywords": [
+    "knowledge-base",
+    "handbook",
+    "docs",
+    "mcp",
+    "second-brain"
+  ],
+  "license": "MIT"
 }
