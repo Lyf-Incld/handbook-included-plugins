@@ -1,0 +1,13 @@
+{
+  "name": "handbook-included",
+  "owner": { "name": "Handbook Included", "url": "https://hbk.lyfincld.com" },
+  "description": "Plugins for Handbook Included: your team handbook and second brain in your coding agent.",
+  "plugins": [
+    {
+      "name": "handbook-included",
+      "source": "./plugins/handbook-included",
+      "description": "Search, write and catch up on your Handbook Included team handbook, keep notes in your own brain, and import whole sites, from your coding agent.",
+      "category": "productivity"
+    }
+  ]
+}

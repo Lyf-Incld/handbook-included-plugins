@@ -1,0 +1,12 @@
+{
+  "name": "handbook-included",
+  "interface": { "displayName": "Handbook Included" },
+  "plugins": [
+    {
+      "name": "handbook-included",
+      "source": { "source": "local", "path": "./plugins/handbook-included" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

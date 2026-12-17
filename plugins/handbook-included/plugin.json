@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "handbook-included",
+  "version": "0.1.0",
+  "description": "Search, write and catch up on your Handbook Included team handbook, keep notes in your own brain, and import whole sites, from your coding agent.",
+  "author": { "name": "Handbook Included", "url": "https://hbk.lyfincld.com" },
+  "homepage": "https://hbk.lyfincld.com",
+  "keywords": ["knowledge-base", "handbook", "docs", "mcp", "second-brain"]
+}

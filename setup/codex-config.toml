@@ -1,0 +1,5 @@
+# Add to ~/.codex/config.toml (or a trusted project's .codex/config.toml),
+# then run: codex mcp login handbook
+[mcp_servers.handbook]
+url = "https://hbk.lyfincld.com/mcp"
+scopes = ["read", "write"]
