@@ -78,9 +78,10 @@ Run `/mcp`, pick `handbook` and sign in. Skills show as
 `/handbook-included:catch-me-up` and so on, and Claude also uses them on its own.
 The plugin includes a SessionStart hook that reminds Claude to read your
 handoff in a git repo; it prints nothing elsewhere. The copy in the Claude
-directory (`directory/handbook-included` here) is the same plugin without the hook,
-because the directory doesn't accept command hooks: `setup` offers two lines
-for `CLAUDE.md` instead.
+directory (`directory/handbook-included` here) is the same plugin without the hook
+and without `import-a-site` (the directory doesn't accept command hooks or
+uploads to other hosts): `setup` offers two lines for `CLAUDE.md` instead of
+the hook, and the connector itself still explains bulk imports.
 
 Without the plugin (MCP only):
 `claude mcp add --transport http handbook https://hbk.lyfincld.com/mcp`

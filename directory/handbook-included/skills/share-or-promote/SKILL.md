@@ -28,7 +28,7 @@ These two do different things. Check which one the person means.
    one exists, offer to merge the note into it with `update_page` instead.
 3. Tidy the note for a team audience: remove personal asides, "I"/"my", half
    finished thoughts, secrets and anything about other people that isn't
-   meant to be shared. Follow `get_guidelines`. Show the person the cleaned
+   meant to be shared, and match the workspace's writing conventions. Show the person the cleaned
    text or a summary of the edits if you changed more than wording.
 4. Choose the space and parent (`list_spaces`, `list_pages`), and confirm:
    "Promote '<title>' to <space> / <parent>?"

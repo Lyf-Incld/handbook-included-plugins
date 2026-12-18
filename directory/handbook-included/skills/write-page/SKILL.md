@@ -10,8 +10,8 @@ and an audit entry. Write as carefully as a colleague would.
 
 ## Before writing
 
-1. Call `get_guidelines` and follow the workspace's rules on tone, templates
-   and where pages go. If `agents_may_write` is false, an Admin has set agents
+1. Check the workspace's writing conventions with `get_guidelines` (tone,
+   templates, where pages go) and match them. If `agents_may_write` is false, an Admin has set agents
    to read-only: don't try to write; draft the text in the chat instead so the
    person can paste it.
 2. Search with `search_pages` for an existing page on the topic. Prefer

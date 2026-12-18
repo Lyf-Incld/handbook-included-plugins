@@ -7,7 +7,7 @@ description: Set up and explain the Handbook Included plugin. Use when the perso
 
 ## 1. Check the connection
 
-Call `get_guidelines`. If it works, say it's connected (and read the rules).
+Call `list_spaces`. If it works, say it's connected and name the spaces.
 If the tools are missing or sign-in fails, explain for this client:
 
 - **Claude (claude.ai, desktop app, Cowork):** open Customize > Plugins, open

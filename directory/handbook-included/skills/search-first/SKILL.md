@@ -19,20 +19,18 @@ so when it is missing.
 
 ## How
 
-1. Call `get_guidelines` once per conversation and follow it (the built-in
-   rules and the workspace's own) for the rest of the conversation.
-2. Call `search_pages` with the question in plain words. Search works by
+1. Call `search_pages` with the question in plain words. Search works by
    keywords and by meaning, so try one or two rephrasings (product names,
    acronyms, the error text) before concluding nothing exists.
-3. Search covers the handbook only. Add `include_brains: true` only when the
+2. Search covers the handbook only. Add `include_brains: true` only when the
    person asks about their own notes or a team brain, or the handbook search
    came back empty and their notes might have it. Say which results came from a
    brain: those are personal or team notes, not agreed handbook content.
-4. Open the best one to three hits with `read_page`. A search hit is only the
+3. Open the best one to three hits with `read_page`. A search hit is only the
    best matching section; read the page before you rely on it.
-5. Answer from what you read and cite each page by title with its link,
+4. Answer from what you read and cite each page by title with its link,
    `https://hbk.lyfincld.com/app/pages/<page_id>`. Quote exact commands and values rather than paraphrasing.
-6. If the handbook is silent, out of date or contradicts the code, say so in
+5. If the handbook is silent, out of date or contradicts the code, say so in
    one line and offer to write or fix the page (see the `write-page` skill).
    Don't invent a team rule.
 
