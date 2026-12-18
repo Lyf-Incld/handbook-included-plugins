@@ -126,10 +126,9 @@ from this repository too.
 ## Permissions
 
 On the sign-in page you approve the connection and pick the workspace (one
-connection reaches one workspace). The agent can read what you can read and,
-with write access, edit what you can edit. For a read-only connection, set
-`scopes = ["read"]` in the Codex config, or connect with a client that asks
-only for `read`. Owners and Admins can switch agent access off for the whole
-workspace, and see and disconnect every connection.
+connection reaches one workspace). The agent can read what you can read and
+edit what your role lets you edit, nothing more. Owners and Admins can make
+agents read-only for the whole workspace (Settings, AI agents: "Agents can make
+changes"), switch agent access off, and see and disconnect every connection.
 
 [Privacy policy](https://www.lyfincld.com/handbook-included/privacy) · [Terms of service](https://www.lyfincld.com/handbook-included/terms)
