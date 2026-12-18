@@ -13,10 +13,11 @@ so saving there never publishes anything to the team.
    this conversation: a clear title, a one-line summary, then the details
    (the problem, what worked, the exact commands or code, links to the repo,
    issue or handbook pages). Leave out secrets and tokens.
-2. Pick the brain. By default save to the person's own brain: call
-   `save_to_brain(title, markdown)` without `brain_id`. If they name a team
-   brain, call `list_brains` and use that `brain_id` (they need `write`
-   access).
+2. Pick the brain. Call `list_brains`. If the person has only their own brain,
+   or the note is clearly personal, use it: `save_to_brain(title, markdown)`
+   without `brain_id`. If they can write to a team brain and the note is about
+   that team's work, ask once: "Your brain, or <team brain>?" Then pass that
+   `brain_id`. If they name a brain, use it without asking.
 3. Avoid duplicates: if they are adding to a topic they saved before, search
    with `search_pages(query, include_brains=true)`, then `read_page` and
    `update_page` that note (with its `base_version`) instead of saving a new

@@ -30,6 +30,8 @@ Call `save_record(kind="handoff", title, markdown, repo, branch, ticket, pr)`:
 - `ticket`: the issue or ticket reference the team uses, copied exactly as it
   appears in the branch name, commits or conversation (PAY-142, #123, ENG-9...).
   Leave it out if there isn't one. Don't invent one.
+- `happened_on`: only when recording past work later (such as from git
+  history); the date the work was done. The entry is then placed in date order.
 - `markdown`, these sections, short and specific:
   - **Done**: what changed, with file paths and commits.
   - **State now**: what works, what doesn't, tests run and their result.

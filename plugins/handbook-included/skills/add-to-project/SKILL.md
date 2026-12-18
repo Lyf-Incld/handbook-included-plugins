@@ -29,7 +29,10 @@ Together they are the team's shared memory, so anyone can catch up or take over.
    long material (a report draft, a full transcript summary) on its own page
    with `create_page` and link it, rather than pasting it all into the entry.
    Link pages as `[title](/app/pages/<id>)` and other entries with the `link`
-   that `get_entries` returns.
+   that `get_entries` returns. If it happened on an earlier day (notes from
+   last week, a backfill), pass `happened_on` with that date. If `add_entry`
+   returns `warnings`, tell the person which linked pages some readers can't
+   open, such as a note in a private brain, and offer to move or promote it.
 3. **Link it to history.** Call `get_entries(page_id)` and look for an entry
    this one updates or corrects: pass `supersedes` (same workstream only). If it
    answers an open question, pass `answers`. Only link what really follows; a
