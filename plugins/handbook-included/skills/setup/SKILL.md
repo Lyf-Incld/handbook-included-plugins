@@ -10,6 +10,11 @@ description: Set up and explain the Handbook Included plugin. Use when the perso
 Call `get_guidelines`. If it works, say it's connected (and read the rules).
 If the tools are missing or sign-in fails, explain for this client:
 
+- **Claude (claude.ai, desktop app, Cowork):** open Customize > Plugins, open
+  Handbook Included, go to its **Connectors** tab and connect `handbook`. If
+  the plugin isn't added yet: Customize > Plugins > **Discover** (once it's in
+  the Claude directory), or **Add > Add marketplace** with
+  `Lyf-Incld/handbook-included-plugins`.
 - **Claude Code:** run `/mcp`, pick `handbook`, and sign in in the browser.
 - **Codex:** run `codex mcp login handbook`.
 - **VS Code (Copilot):** start any Handbook Included tool; VS Code opens the browser

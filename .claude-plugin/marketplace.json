@@ -6,7 +6,7 @@
     {
       "name": "handbook-included",
       "source": "./plugins/handbook-included",
-      "description": "Search, write and catch up on your Handbook Included team handbook, keep notes in your own brain, and import whole sites, from your coding agent.",
+      "description": "Search, write and catch up on your Handbook Included team handbook, keep a shared project memory and handoffs, save notes to your own brain, and import whole sites, from Claude, Cowork or your coding agent.",
       "category": "productivity"
     }
   ]

@@ -1,9 +1,10 @@
-# Handbook Included for coding agents
+# Handbook Included for Claude and coding agents
 
 [Handbook Included](https://www.lyfincld.com/handbook-included) · [Open the app](https://hbk.lyfincld.com)
 
-Use your Handbook Included handbook and second brain from Claude Code, Codex,
-VS Code (GitHub Copilot) and other agents. The plugin connects the
+Use your Handbook Included handbook, project journals and second brain from
+Claude (chat, Cowork and Claude Code), Codex, VS Code (GitHub Copilot) and
+other agents. The plugin connects the
 Handbook Included MCP server (https://hbk.lyfincld.com/mcp) and adds skills:
 
 | Skill | What it does |
@@ -37,12 +38,41 @@ you can see; every change is versioned and shows in the audit log as made by
 an agent on your behalf. Disconnect it any time in Handbook Included under
 Settings, Agents.
 
+## Claude (claude.ai, the desktop app and Cowork)
+
+Plugins you add here are saved to your Claude account, so they also work in
+Cowork and in Claude Code without installing again.
+
+**From the Claude directory** (once it's listed): open
+[Customize > Plugins](https://claude.ai/customize/plugins), choose
+**Discover**, search for Handbook Included and select **Add**.
+
+**From GitHub** (works today): open
+[Customize > Plugins](https://claude.ai/customize/plugins), choose
+**Add > Add marketplace**, enter `Lyf-Incld/handbook-included-plugins`, then add
+Handbook Included from the list.
+
+Then open the plugin's **Connectors** tab and connect `handbook`: sign
+in and pick your workspace. Skills load either way, but they can't reach
+Handbook Included until the connector shows **Connected**. To get new versions,
+select **Check for updates** on the marketplace, or turn on **Sync
+automatically**.
+
+Only the connector, no skills: add a custom connector at
+[Customize > Connectors](https://claude.ai/customize/connectors) with the URL
+`https://hbk.lyfincld.com/mcp`.
+
 ## Claude Code
+
+If you added the plugin in Claude (above), it's already there: run
+`/reload-plugins`. Otherwise, from GitHub:
 
 ```
 /plugin marketplace add Lyf-Incld/handbook-included-plugins
 /plugin install handbook-included@handbook-included
 ```
+
+Update later with `/plugin marketplace update handbook-included`.
 
 Run `/mcp`, pick `handbook` and sign in. Skills show as
 `/handbook-included:catch-me-up` and so on, and Claude also uses them on its own.
