@@ -13,6 +13,11 @@ Together they are the team's shared memory, so anyone can catch up or take over.
    (use `list_spaces` to find it). Pick the workstream the person means. If
    none fits, offer to start one with `create_workstream(space_id, title,
    purpose)` and ask before creating it. Never guess between two.
+   Always pass a short brief as `purpose`, drafted from what the person has
+   told you: **Goal** (one line), **Scope** (what's in and out), **People**
+   (who's involved, who owns it). Show it with the confirmation question and
+   leave a part out rather than guess it. This brief is the page text above
+   the journal; it isn't updated later (progress goes in entries).
 2. **Write the entry.** Choose the `type`:
    - `finding`: something learned or observed
    - `decision`: something agreed, with the reason
