@@ -14,6 +14,23 @@ Handbook Included MCP server (https://hbk.lyfincld.com/mcp) and adds skills:
 | `save-to-brain` | Saves a note, snippet or decision to your private brain |
 | `share-or-promote` | Shares a brain with a colleague, or promotes a note into the handbook |
 | `import-a-site` | Moves a whole site (Google Sites, Confluence, Notion, a docs folder) in with the bulk importer: build the ZIP, dry run, import |
+| `dev-records` | Coding sessions: reads the last handoff for your repo and branch at the start, writes one after substantial work, and offers a decision record (ADR) when you pick between options. Saved to your private Dev log |
+| `add-to-project` | Adds a finding, decision, question or note to a project workstream's journal (shared team memory), linked to what it updates or answers |
+| `take-over` | Catches you up on a project or briefs you to take over someone's work, from the journal entries, with links |
+| `setup` | How to use this plugin: checks the connection, lists what each skill does, and (only if you say yes) adds handoff lines to your repo's `AGENTS.md` or `CLAUDE.md` |
+
+## Getting started
+
+1. Install the plugin for your agent (below) and sign in once.
+2. Ask your agent "set up Handbook Included" or run the `setup` skill. It checks
+   the connection and shows what you can ask for.
+3. Work as usual. In a git repo, the agent picks up the last handoff for your
+   branch and leaves a new one when it finishes something substantial. In
+   Claude Code a start-of-session hook reminds it; in other agents, `setup`
+   can add two lines to `AGENTS.md` that do the same.
+
+Your Dev log is private: not even workspace Owners or Admins can open it. When
+something is worth sharing, the agent offers to summarise it into a team brain.
 
 You sign in once in the browser. The agent then acts as you and sees only what
 you can see; every change is versioned and shows in the audit log as made by
@@ -29,6 +46,8 @@ Settings, Agents.
 
 Run `/mcp`, pick `handbook` and sign in. Skills show as
 `/handbook-included:catch-me-up` and so on, and Claude also uses them on its own.
+The plugin includes a SessionStart hook that reminds Claude to read your
+handoff in a git repo; it prints nothing elsewhere.
 
 Without the plugin (MCP only):
 `claude mcp add --transport http handbook https://hbk.lyfincld.com/mcp`
