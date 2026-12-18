@@ -77,7 +77,10 @@ Update later with `/plugin marketplace update handbook-included`.
 Run `/mcp`, pick `handbook` and sign in. Skills show as
 `/handbook-included:catch-me-up` and so on, and Claude also uses them on its own.
 The plugin includes a SessionStart hook that reminds Claude to read your
-handoff in a git repo; it prints nothing elsewhere.
+handoff in a git repo; it prints nothing elsewhere. The copy in the Claude
+directory (`directory/handbook-included` here) is the same plugin without the hook,
+because the directory doesn't accept command hooks: `setup` offers two lines
+for `CLAUDE.md` instead.
 
 Without the plugin (MCP only):
 `claude mcp add --transport http handbook https://hbk.lyfincld.com/mcp`

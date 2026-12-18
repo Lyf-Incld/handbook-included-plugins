@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "handbook": { "type": "streamable-http", "url": "https://hbk.lyfincld.com/mcp" }
+  }
+}

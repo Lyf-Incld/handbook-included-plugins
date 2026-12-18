@@ -44,8 +44,10 @@ Keep it to these lines:
 
 Say what is already on for this client:
 
-- **Claude Code:** the plugin's start-of-session hook already reminds you to
-  read the branch's handoff. Nothing to do.
+- **Claude Code, installed from GitHub:** the plugin's start-of-session hook
+  already reminds you to read the branch's handoff. Nothing to do.
+- **Claude Code, installed from the Claude directory:** directory plugins carry
+  no hooks, so treat it like the other clients below.
 - **Other clients** (Codex, Copilot, Cursor): nothing runs on its own, so the
   reliable trigger is a short rule in the repo.
 

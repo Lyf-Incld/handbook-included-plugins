@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "handbook": { "type": "http", "url": "https://hbk.lyfincld.com/mcp" }
+  }
+}
